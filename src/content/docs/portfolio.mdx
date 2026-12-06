@@ -1,0 +1,44 @@
+---
+title: Portfolio
+description: Selected work by Andy Pierce across tabletop RPG software, homelab operations, and public documentation.
+template: splash
+---
+
+import '../../styles/portfolio.css';
+
+<div class="portfolio">
+  <p class="portfolio-intro">I’m Andy Pierce. Here are three things I’ve built, the problems they solve, and what I tested before trusting them.</p>
+  <nav aria-label="Jump to a case study">
+    <a href="#endless-codex">Endless Codex</a>
+    <a href="#homelab-recovery">Homelab recovery</a>
+    <a href="#documentation-site">Documentation site</a>
+  </nav>
+
+  <article id="endless-codex" class="portfolio-case">
+    <p class="portfolio-label">01 / Application engineering</p>
+    <h2>Endless Codex</h2>
+    <p>In a tabletop campaign, awarding XP or loot shouldn’t make the player stop and re-enter it. I built campaign saves that update the sheet and journal together, so retrying a reward doesn’t grant it twice.</p>
+    <p>D&amp;D 3.5 and Pathfinder 2e Remaster keep separate character sheets on a shared save system. A checkpoint can rewind gameplay without touching permissions or billing. Before a restore takes effect, the campaign owner approves it and the app saves a way back.</p>
+    <p class="portfolio-proof"><strong>Verified:</strong> Duplicate rewards granted once in local tests. A hosted development test rewound quest and encounter progress, then recovered it from the safety checkpoint.</p>
+    <a href="/projects/endless-codex/">Explore Endless Codex</a>
+  </article>
+
+  <article id="homelab-recovery" class="portfolio-case">
+    <p class="portfolio-label">02 / Infrastructure and recovery</p>
+    <h2>SinLess homelab</h2>
+    <p>I wanted to be able to tell when a node was running out of capacity and know what to do if it went down. I built a Proxmox monitoring setup that shows CPU, RAM, and storage usage per node, with Prometheus collecting data and Grafana displaying it.</p>
+    <p>I paired scheduled Proxmox Backup Server backups with an encrypted offsite copy in Cloudflare R2. The point wasn’t just to get a green backup notification. It was to have a recovery path that doesn’t depend on the original host.</p>
+    <p class="portfolio-proof"><strong>Verified:</strong> A test guest restored in isolation from a local backup. A full recovery from the R2 copy hasn’t been verified yet.</p>
+    <a href="/homelab/backups/">Read the backup and recovery guide</a>
+  </article>
+
+  <article id="documentation-site" class="portfolio-case">
+    <p class="portfolio-label">03 / Web publishing</p>
+    <h2>SinLess Industries documentation</h2>
+    <p>I wanted to share what I’ve learned without exposing the actual lab. I use Astro Starlight to turn Markdown into a searchable static site, published through a dedicated Cloudflare Tunnel. The recovery runbooks stay on a separate, authenticated site.</p>
+    <p class="portfolio-proof"><strong>Verified:</strong> Navigation and search work on phone and desktop. Private runbook routes aren’t served by the public site.</p>
+    <a href="/docs/">Browse the public docs</a> · <a href="https://github.com/Sinless777/Docs">View the source on GitHub</a>
+  </article>
+
+  <p class="portfolio-contact">Want to talk about one of these builds? <a href="/about/#connect-with-me">Get in touch</a>.</p>
+</div>
