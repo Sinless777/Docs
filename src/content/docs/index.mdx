@@ -1,28 +1,61 @@
 ---
 title: Home
-description: Andy’s projects, selected work, and public documentation at SinLess Industries.
+description: "The home of SinLess Industries: Andy Pierce’s software projects, game worlds, and homelab guides."
 template: splash
 hero:
-  title: Build it. Run it. Recover it.
-  tagline: I’m Andy, the builder behind SinLess Industries. This is where I share what I’m building, what I’ve set up, and what I’ve learned keeping it running.
+  title: Engineering intelligence. Building worlds.
+  tagline: I’m Andy Pierce, the founder behind SinLess Industries. I build tools for tabletop campaigns, experiment with AI, and run the homelab that lets me test ideas for real.
   image:
     file: ../../assets/sinless-avatar.png
-    alt: A black hood with a bright green emblem and a white grin
+    alt: Black hood with a toxic-green emblem and a white grin
   actions:
-    - text: Explore the projects
+    - text: Explore my work
       link: /projects/
       icon: right-arrow
-    - text: Read the docs
+    - text: Read the homelab docs
       link: /docs/
       variant: minimal
 ---
 
-<section class="field-notes" aria-labelledby="explore">
-  <h2 id="explore">Explore SinLess Industries</h2>
-  <div class="notes-grid">
-    <a class="note-card" href="/about/"><strong>About</strong><p>Who I am and why I build.</p></a>
-    <a class="note-card" href="/portfolio/"><strong>Portfolio</strong><p>Selected work and the decisions behind it.</p></a>
-    <a class="note-card" href="/projects/"><strong>Projects</strong><p>What’s on the workbench, starting with Endless Codex.</p></a>
-    <a class="note-card" href="/docs/"><strong>Docs</strong><p>Practical guides on architecture, backups, DNS, and maintenance.</p></a>
-  </div>
-</section>
+import '../../styles/home.css';
+
+<div class="sinless-home">
+  <section aria-labelledby="workbench">
+    <p class="home-kicker">01 / On the workbench</p>
+    <h2 id="workbench">What I’m building</h2>
+    <div class="home-work">
+      <a class="home-tile home-feature" href="/projects/endless-codex/">
+        <span class="home-label">Featured project · SinLess Games</span>
+        <strong>Endless Codex</strong>
+        <p>A tabletop RPG app that keeps campaigns, character sheets, and gameplay progress together. Less bookkeeping, more time at the table.</p>
+        <span class="home-action">Explore Endless Codex <span aria-hidden="true">↗</span></span>
+      </a>
+      <a class="home-tile" href="/portfolio/">
+        <span class="home-label">Portfolio · Infrastructure</span>
+        <strong>The SinLess Homelab</strong>
+        <p>Proxmox, monitoring, and backups with recovery in mind. My test bed for the systems I want to understand before I depend on them.</p>
+        <span class="home-action">See the setup <span aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="guides">
+    <p class="home-kicker">02 / From the lab</p>
+    <h2 id="guides">Guides worth keeping handy</h2>
+    <ul class="home-guides">
+      <li><a href="/homelab/backups/"><strong>Backups and recovery</strong><span>Test a restore before you need one.</span></a></li>
+      <li><a href="/homelab/dns/"><strong>Public and local DNS</strong><span>Publish a site without exposing the lab.</span></a></li>
+      <li><a href="/homelab/maintenance/"><strong>Maintenance</strong><span>Know what to check before and after an update.</span></a></li>
+    </ul>
+    <p><a href="/docs/">Browse all public docs</a></p>
+  </section>
+
+  <section class="home-about" aria-labelledby="builder">
+    <div>
+      <p class="home-kicker">03 / The person behind it</p>
+      <h2 id="builder">From turning wrenches to building software</h2>
+      <p>Working on mechanical systems taught me to find the fault before replacing the part. I bring that same habit to software, infrastructure, and game design.</p>
+    </div>
+    <a href="/about/">More about me <span aria-hidden="true">↗</span></a>
+  </section>
+</div>

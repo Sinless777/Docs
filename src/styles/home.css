@@ -1,0 +1,46 @@
+.sinless-home {
+  --tile-bg: var(--sl-color-gray-6);
+  --tile-line: var(--sl-color-gray-5);
+}
+.sinless-home section { border-top: 1px solid var(--tile-line); padding-block: 1.6rem 2.4rem; }
+.sinless-home .home-kicker, .sinless-home .home-label {
+  color: var(--sinless-kicker);
+  font: 700 .78rem/1.5 var(--sl-font-mono);
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+.sinless-home h2 { margin-block: .35rem 1rem; letter-spacing: -.035em; line-height: 1.18; }
+.sinless-home .home-work { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1rem; }
+.sinless-home a.home-tile {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: .6rem;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border: 1px solid var(--tile-line);
+  background: var(--tile-bg);
+  border-radius: .85rem;
+  color: var(--sl-color-white);
+  text-decoration: none;
+}
+.sinless-home a.home-feature {
+  border-color: color-mix(in srgb, var(--sinless-kicker) 45%, var(--tile-line));
+  background: linear-gradient(145deg, var(--sl-color-accent-low), var(--tile-bg) 85%);
+}
+.sinless-home .home-tile strong { font-size: clamp(1.3rem, 3vw, 2rem); line-height: 1.16; }
+.sinless-home .home-tile p, .sinless-home .home-about p:not(.home-kicker) { color: var(--sl-color-gray-2); margin: 0; }
+.sinless-home .home-action { color: var(--sinless-kicker); font-weight: 700; }
+.sinless-home a.home-tile:hover { border-color: var(--sinless-kicker); }
+.sinless-home a:hover .home-action { text-decoration: underline; }
+.sinless-home a:focus-visible { outline: 2px solid var(--sinless-kicker); outline-offset: 3px; }
+.sinless-home .home-guides { list-style: none; margin: 0; padding: 0; }
+.sinless-home .home-guides li { border-bottom: 1px solid var(--tile-line); margin: 0; }
+.sinless-home .home-guides a { display: flex; justify-content: space-between; gap: .4rem 1.25rem; flex-wrap: wrap; padding-block: .8rem; text-decoration: none; }
+.sinless-home .home-guides a:hover strong { text-decoration: underline; }
+.sinless-home .home-guides span { color: var(--sl-color-gray-2); }
+.sinless-home .home-about { display: flex; align-items: end; flex-wrap: wrap; gap: 1rem 2rem; }
+.sinless-home .home-about div { flex: 1 1 24rem; min-width: 0; }
+@media (max-width: 41rem) {
+  .sinless-home .home-work { grid-template-columns: minmax(0, 1fr); }
+  .sinless-home .home-guides a { flex-direction: column; }
+}
