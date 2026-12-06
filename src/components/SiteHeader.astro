@@ -1,0 +1,32 @@
+---
+import Header from '@astrojs/starlight/components/Header.astro';
+
+const links = [
+  ['Home', '/'],
+  ['About', '/about/'],
+  ['Portfolio', '/portfolio/'],
+  ['Projects', '/projects/'],
+  ['Docs', '/docs/'],
+];
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const active = path.startsWith('/homelab/') ? '/docs/'
+  : path.startsWith('/projects/') ? '/projects/' : path;
+---
+<div class="site-header">
+  <div class="standard"><Header /></div>
+  <nav aria-label="Main navigation">
+    {links.map(([label, href]) => (
+      <a href={href} aria-current={active === href ? (path === href ? 'page' : 'location') : undefined}>{label}</a>
+    ))}
+  </nav>
+</div>
+<style>
+  :global(:root) { --sl-nav-height: 6rem; }
+  .site-header { height: 100%; display: grid; grid-template-rows: 3.5rem 2.5rem; }
+  .standard { min-width: 0; }
+  nav { display: flex; align-items: center; gap: clamp(.6rem, 4vw, 2rem); font-size: .875rem; }
+  nav a { color: var(--sl-color-gray-2); text-decoration: none; font-weight: 650; padding-block: .3rem; }
+  nav a[aria-current], nav a:hover { color: var(--sinless-kicker); }
+  nav a[aria-current] { box-shadow: 0 2px currentColor; }
+  nav a:focus-visible { outline: 2px solid var(--sinless-kicker); outline-offset: 3px; }
+</style>

@@ -1,10 +1,11 @@
 ---
-title: About the field notes
-description: About Andy and the SinLess Industries documentation site.
+title: About
+description: Meet Andy, the builder behind SinLess Industries.
+template: splash
 ---
 
-I’m Andy, the builder behind SinLess Industries. I run a homelab and build software, including a tabletop RPG app called [Endless Codex](/projects/endless-codex/).
+I’m Andy, the builder behind SinLess Industries. I build software and run a homelab because I like understanding how things work, including what it takes to get them back up when they break.
 
-I started these notes with a question: if a server stops booting, what would I need to get back up and running? That’s why the first guides cover [backups](/homelab/backups/), [network boundaries](/homelab/dns/), and [maintenance](/homelab/maintenance/).
+I’m building [Endless Codex](/projects/endless-codex/) through SinLess Games. The goal is to let tabletop groups spend less time doing bookkeeping and more time playing.
 
-These are the public notes. The inventory, credentials, and recovery runbooks for my actual network stay private.
+The [portfolio](/portfolio/) shows selected work. The [docs](/docs/) are the public guides I can share without publishing the details of my private network.

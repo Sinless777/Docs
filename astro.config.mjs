@@ -6,19 +6,19 @@ export default defineConfig({
   output: 'static',
   integrations: [
     starlight({
-      title: 'SinLess Field Notes',
-      description: 'Public homelab and project notes from SinLess Industries.',
+      title: 'SinLess Industries',
+      description: 'Andy’s homelab, projects, portfolio, and public documentation.',
       social: [{ icon: 'github', label: 'Docs on GitHub', href: 'https://github.com/Sinless777/Docs' }],
       customCss: ['./src/styles/sinless.css'],
+      components: { Header: './src/components/SiteHeader.astro' },
       sidebar: [
+        { slug: 'docs' },
         { label: 'Homelab', items: [
           { slug: 'homelab/architecture' },
           { slug: 'homelab/backups' },
           { slug: 'homelab/dns' },
           { slug: 'homelab/maintenance' },
         ] },
-        { label: 'Projects', items: [{ slug: 'projects/endless-codex' }] },
-        { slug: 'about' },
       ],
     }),
   ],
