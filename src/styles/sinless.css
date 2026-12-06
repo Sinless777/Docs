@@ -1,0 +1,21 @@
+:root {
+  --sl-color-accent-low: #203100;
+  --sl-color-accent: #a3ff12;
+  --sl-color-accent-high: #c7ff70;
+  --sl-color-black: #090b08;
+  --sl-color-gray-6: #121610;
+  --sl-color-gray-5: #293120;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d9f8ad;
+  --sl-color-accent: #365b00;
+  --sl-color-accent-high: #233d00;
+  --sl-color-black: #fafcf5;
+  --sl-color-gray-6: #eff4e7;
+  --sl-color-gray-5: #d9e2ce;
+}
+
+.hero h1 { letter-spacing: -0.055em; }
+[data-has-hero] .page {
+  background: radial-gradient(ellipse at 80% 2%, var(--sl-color-accent-low), transparent 38%);
+}
