@@ -114,7 +114,7 @@ TypeScript, React, Vite, Tauri, Rust, Hono, tRPC, Cloudflare Workers, Cloudflare
 
 **Artificial intelligence designed for orchestration, automation, and human augmentation.**
 
-Aerealith AI represents the evolution of my earlier Helix AI research and ambitions surrounding intelligent systems.
+Aerealith AI is the project formerly known as Helix AI.
 
 Rather than creating another conventional chatbot, my vision for Aerealith is to develop an extensible intelligence platform capable of coordinating multiple AI models, specialized agents, external tools, knowledge systems, and automated workflows.
 
@@ -147,7 +147,6 @@ Aerealith remains a long-term research and development initiative within the Sin
 
 - Website: https://aerealith.com
 - GitHub: https://github.com/SinLess-Games/Aerealith
-- Original Helix AI Project: https://github.com/SinLess-Games/Helix-AI
 
 ---
 
